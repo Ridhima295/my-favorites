@@ -8,5 +8,5 @@ A quick list of things i enjoy:
 ## Music
 -[Criminal]
 
-## Hobbies $ Study Breaks
+## Hobbies & Study Breaks
 -[to watch my comfort series]
